@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Closed_Matter_Requires_Outcome</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Matter_Status__c, &quot;Closed&quot;),
+    OR(
+        ISBLANK( TEXT(Case_Outcome__c)),
+        ISPICKVAL(Case_Outcome__c, &quot;Pending&quot;)
+    )
+)</errorConditionFormula>
+    <errorDisplayField>Case_Outcome__c</errorDisplayField>
+    <errorMessage>Please select a final case outcome before closing the matter</errorMessage>
+</ValidationRule>

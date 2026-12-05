@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LexCare_Matter_Highlights</fullName>
+    <fields>Name</fields>
+    <fields>Matter_Status__c</fields>
+    <fields>Client__c</fields>
+    <fields>Priority__c</fields>
+    <fields>Case_Outcome__c</fields>
+    <label>LexCare Matter Highlights</label>
+</CompactLayout>

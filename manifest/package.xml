@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+
+    <types>
+        <members>Account</members>
+        <members>Legal_Matter__c</members>
+        <members>Lawyer_Profile__c</members>
+        <members>Matter_Assignment__c</members>
+        <members>Court_Hearing__c</members>
+        <members>Legal_Document__c</members>
+        <members>Invoice__c</members>
+        <members>Payment__c</members>
+        <members>Hearing_Conflict_Rule__mdt</members>
+        <name>CustomObject</name>
+    </types>
+
+    <types>
+        <members>LegalMatterTriggerHandler</members>
+        <members>MatterService</members>
+        <members>MatterClosureNotificationQueueable</members>
+        <members>MatterOutcomeCleanupBatch</members>
+        <members>MatterOutcomeCleanupScheduler</members>
+        <members>LawyerSpecializationCheck</members>
+        <members>HearingConflictPolicy</members>
+        <members>BaseHearingConflictPolicy</members>
+        <members>DefaultHearingConflictPolicy</members>
+        <members>HearingConflictEngine</members>
+        <members>LegalMatterTriggerHandlerTest</members>
+        <members>MatterServiceTest</members>
+        <members>MatterOutcomeCleanupBatchTest</members>
+        <members>MatterOutcomeCleanupSchedulerTest</members>
+        <members>LawyerSpecializationCheckTest</members>
+        <members>HearingConflictEngineTest</members>
+        <name>ApexClass</name>
+    </types>
+
+    <types>
+        <members>LegalMatterTrigger</members>
+        <name>ApexTrigger</name>
+    </types>
+
+    <types>
+        <members>clientMatterList</members>
+        <members>matterStatusFilter</members>
+        <name>LightningComponentBundle</name>
+    </types>
+    
+    <types>
+        <members>LexCare</members>
+        <name>CustomApplication</name>
+    </types>
+
+    <types>
+        <members>Payment_Update_Invoice_Status</members>
+        <members>Invoice_Overdue_Status_Update</members>
+        <members>Matter_Assignment_Default_Role</members>
+        <members>Hearing_Remainder</members>
+        <members>LexCare_Schedule_Court_Hearing_Screen</members>
+        <name>Flow</name>
+    </types>
+
+    <types>
+        <members>LexCare_Invoice_Access</members>
+        <members>LexCare_Legal_Assistant</members>
+        <members>LexCare_Lawyer</members>
+        <members>LexCare_Office_Manager</members>
+        <members>LexCare_Senior_Manager</members>
+        <members>LexCare_Executive_Approver</members>
+        <members>LexCare_Read_Only_Reviewer</members>
+        <name>PermissionSet</name>
+    </types>
+
+    <types>
+        <members>LexCare_Read_Only_Access</members>
+        <name>PermissionSetGroup</name>
+    </types>
+
+    <types>
+        <members>Legal_Matter__c-Legal Matter Layout</members>
+        <members>Lawyer_Profile__c-Lawyer Profile Layout</members>
+        <members>Matter_Assignment__c-Matter Assignment Layout</members>
+        <members>Court_Hearing__c-Court Hearing Layout</members>
+        <members>Legal_Document__c-Legal Document Layout</members>
+        <members>Invoice__c-Invoice Layout</members>
+        <members>Payment__c-Payment Layout</members>
+        <name>Layout</name>
+    </types>
+
+    <types>
+        <members>Legal_Matter__c.LexCare_Matter_Highlights</members>
+        <name>CompactLayout</name>
+    </types>
+
+    <types>
+        <members>LexCare_Civil_Matter_Progress</members>
+        <members>LexCare_Criminal_Matter_Progress</members>
+        <name>PathAssistant</name>
+    </types>
+
+    <types>
+        <members>LexCare_Office_Managers</members>
+        <name>Group</name>
+    </types>
+
+    <types>
+        <members>Legal_Matter__c</members>
+        <name>SharingRules</name>
+    </types>
+    
+    <types>
+        <members>Legal_Matter__c.Civil_Matter</members>
+        <members>Legal_Matter__c.Criminal_Matter</members>
+        <name>RecordType</name>
+    </types>
+
+    <types>
+        <members>Legal_Matter__c.Filing_Date_Cannot_Be_Future</members>
+        <members>Legal_Matter__c.Closed_Matter_Requires_Outcome</members>
+        <members>Court_Hearing__c.Hearing_Date_Required</members>
+        <members>Invoice__c.Due_Date_After_Invoice_Date</members>
+        <members>Payment__c.Payment_Amount_Must_Be_Positive</members>
+        <members>Invoice__c.Invoice_Amount_Must_Be_Positive</members>
+        <name>ValidationRule</name>
+    </types>
+
+    <!-- Custom Metadata Records -->
+    <types>
+        <members>Hearing_Conflict_Rule.Ignore_Cancelled</members>
+        <members>Hearing_Conflict_Rule.gnore_Adjourned</members>
+        <name>CustomMetadata</name>
+    </types>
+
+    <!-- Invoice Approval Process -->
+    <types>
+        <members>Invoice__c.LexCare_Invoice_Approval</members>
+        <name>ApprovalProcess</name>
+    </types>
+
+    <!-- Account Matching and Duplicate Rules -->
+    <types>
+        <members>Account.LexCare_Account_Matching</members>
+        <name>MatchingRule</name>
+    </types>
+    <types>
+        <members>Account.LexCare_Account_Duplicate_Rule</members>
+        <name>DuplicateRule</name>
+    </types>
+
+    <!-- Reports and Dashboard -->
+    <types>
+        <members>LexCareReports/Payments_Received_nCs</members>
+        <members>LexCareReports/Lawyer_Workload_JIi</members>
+        <members>LexCareReports/Pending_Invoices_Hzb</members>
+        <members>LexCareReports/Matters_by_Priority_f4j</members>
+        <members>LexCareReports/Open_Legal_Matters_TXX</members>
+        <members>LexCareReports/Document_by_Type_DHz</members>
+        <members>LexCareReports/Upcoming_Court_Hearing_HvE</members>
+        <members>LexCareReports/Overdue_Invoices_xbq</members>
+        <name>Report</name>
+    </types>
+    <types>
+        <members>LexCareDashboard/dBLpdHMATMjvQAEmsQiNjuxRNJPPQd</members>
+        <name>Dashboard</name>
+    </types>
+
+    <!-- Custom Object Tabs -->
+    <types>
+        <members>Invoice__c </members>
+        <members>Lawyer_Profile__c </members>
+        <members>Legal_Document__c </members>
+        <members>Legal_Matter__c </members>
+        <members>Matter_Assignment__c</members>
+        <members>Payment__c </members>
+        <members>Court_Hearing__c </members>
+        <name>CustomTab</name>
+    </types>
+
+    <!-- Lightning Record Pages -->
+    <types>
+        <members>LexCare_UtilityBar </members>
+         <members>Legal_Matter_Record_Page </members>
+        <name>FlexiPage</name>
+    </types>
+
+    <!-- Quick Actions -->
+    <types>
+        <members>Legal_Matter__c.Schedule_Court_Hearing </members>
+        <name>QuickAction</name>
+    </types>
+    <!-- Role -->
+    <types>
+        <members>Office_Manager</members>
+        <members>Read_Only_Reviewer</members>
+        <members>Approver</members>
+        <members>Legal_Assistant</members>
+        <members>Lawyer</members>
+        <members>senior_manger</members>
+        <name>Role</name>
+    </types>
+    <! --ReportFolder -->
+    <types>
+    <members>LexCareReports</members>
+    <name>ReportFolder</name>
+    </types>
+    <! --DashboardFolder -->
+    <types>
+    <members>LexCareDashboard</members>
+    <name>DashboardFolder</name>
+    </types>
+    <types>
+    <members>Sharing</members>
+    <name>Settings</name>
+</types>
+
+    <version>65.0</version>
+</Package>

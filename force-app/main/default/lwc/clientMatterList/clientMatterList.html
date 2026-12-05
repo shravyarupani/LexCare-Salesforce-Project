@@ -1,0 +1,114 @@
+<template>
+    <lightning-card title="LexCare Matter Overview" icon-name="standard:case">
+
+        <div class="dashboard">
+
+            <!-- Summary cards -->
+            <div class="summary-grid">
+
+                <div class="summary-card">
+                    <p class="summary-label">Total Matters</p>
+                    <p class="summary-number">{totalCount}</p>
+                </div>
+
+                <div class="summary-card">
+                    <p class="summary-label">Open Matters</p>
+                    <p class="summary-number">{openCount}</p>
+                </div>
+
+                <div class="summary-card">
+                    <p class="summary-label">Closed Matters</p>
+                    <p class="summary-number">{closedCount}</p>
+                </div>
+
+            </div>
+
+            <!-- Refresh button -->
+            <div class="refresh-container">
+                <lightning-button
+                    label="Refresh"
+                    icon-name="utility:refresh"
+                    onclick={handleRefresh}
+                    variant="neutral">
+                </lightning-button>
+            </div>
+
+            <!-- Loading -->
+            <template if:true={isLoading}>
+                <lightning-spinner
+                    alternative-text="Loading matters"
+                    size="small">
+                </lightning-spinner>
+            </template>
+
+            <!-- Filter and matter list -->
+            <template if:true={hasAnyMatters}>
+
+                <c-matter-status-filter
+                    onstatuschange={handleStatusChange}>
+                </c-matter-status-filter>
+
+                <h2 class="section-title">Client Legal Matters</h2>
+
+                <template if:true={hasFilteredMatters}>
+                    <template for:each={filteredMatters} for:item="matter">
+
+                        <div key={matter.Id} class="matter-row">
+
+                            <div class="matter-main">
+                                <a href={matter.recordUrl} class="matter-link">
+                                    {matter.Name}
+                                </a>
+
+                                <p class="matter-type">
+                                    {matter.Matter_Type__c}
+                                </p>
+                            </div>
+
+                            <div class="matter-details">
+                                <lightning-badge
+                                    label={matter.Matter_Status__c}>
+                                </lightning-badge>
+
+                                <p class="priority">
+                                    Priority: {matter.Priority__c}
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </template>
+                </template>
+
+                <!-- No matching filter results -->
+                <template if:true={showNoFilterResults}>
+                    <div class="empty-state">
+                        No matters found for the selected status.
+                    </div>
+                </template>
+
+            </template>
+
+            <!-- No matters at all -->
+            <template if:true={showEmptyState}>
+                <div class="empty-state">
+                    <lightning-icon
+                        icon-name="utility:info"
+                        size="small">
+                    </lightning-icon>
+
+                    <p>No legal matters are linked to this client yet.</p>
+                </div>
+            </template>
+
+            <!-- Error -->
+            <template if:true={errorMessage}>
+                <div class="error-message">
+                    {errorMessage}
+                </div>
+            </template>
+
+        </div>
+
+    </lightning-card>
+</template>

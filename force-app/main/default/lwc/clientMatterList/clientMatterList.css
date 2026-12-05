@@ -1,0 +1,83 @@
+.dashboard {
+    padding: 16px;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.summary-card {
+    background: #f4f6f9;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+.summary-label {
+    color: #5c5c5c;
+    font-size: 12px;
+}
+
+.summary-number {
+    font-size: 26px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+.refresh-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+}
+
+.section-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.matter-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 8px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.matter-link {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.matter-type {
+    color: #666666;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.matter-details {
+    text-align: right;
+}
+
+.priority {
+    color: #666666;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.empty-state {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 8px;
+    color: #666666;
+}
+
+.error-message {
+    color: #ba0517;
+    padding: 12px 0;
+}
