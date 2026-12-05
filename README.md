@@ -97,7 +97,7 @@ LexCare_SF_LWC/
 1. Clone this repository:
 
    ```bash
-   git clone <YOUR_REPOSITORY_URL>
+   git clone https://github.com/shravyarupani/LexCare-Salesforce-Project.git
    ```
 
 2. Open the project folder in Visual Studio Code.
